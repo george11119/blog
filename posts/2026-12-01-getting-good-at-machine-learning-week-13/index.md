@@ -6,7 +6,7 @@ description: "pain"
 ---
 
 <figure>
-  <img src="assets/image-20261201-194006.png" alt="me writing weekly blog posts on my progress be like:">
+  <img src="./assets/image-20261201-194006.png" alt="me writing weekly blog posts on my progress be like:">
   <figcaption>me writing weekly blog posts on my progress be like:</figcaption>
 </figure>
 
